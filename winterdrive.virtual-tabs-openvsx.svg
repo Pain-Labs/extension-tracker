@@ -15,14 +15,14 @@
   <line x1="96" y1="112.1" x2="856" y2="111.3" stroke="#2c2a29" stroke-width="1" stroke-dasharray="6 4" opacity="0.2"/><text x="86" y="117.0" text-anchor="end" font-family="'Caveat', cursive, sans-serif" font-size="16" font-weight="600" fill="#2c2a29">30K</text>
   <path d="M94.8,111.7 L94.7,456.8 L854.8,456.0" fill="none" stroke="#2c2a29" stroke-width="2.5" stroke-linecap="round"/>
   
-  <path d="M97.7,418.3 L101.5,411.2 L107.6,406.4 L167.3,379.4 L183.3,377.9 L193.9,377.1 L222.8,366.4 L237.8,362.7 L248.8,362.9 L252.7,359.5 L278.8,353.7 L287.6,354.3 L292.5,356.3 L323.2,347.9 L341.8,338.0 L344.4,338.5 L345.8,339.7 L361.5,334.2 L398.9,326.8 L416.3,325.6 L426.1,324.5 L428.9,324.8 L434.9,327.4 L455.2,316.1 L463.6,315.2 L474.6,310.9 L504.0,296.8 L524.9,294.9 L547.5,291.0 L555.9,293.1 L578.1,289.1 L597.3,278.7 L607.3,279.4 L613.8,276.3 L619.8,272.0 L640.3,272.7 L646.5,271.3 L651.9,269.8 L662.0,269.9 L703.3,265.4 L710.7,263.5 L717.2,266.5 L733.3,262.6 L733.8,260.7 L743.8,258.7 L762.6,255.2 L769.0,258.1 L780.2,251.0 L787.7,252.5 L793.9,252.0 L799.8,252.1 L806.6,250.7 L810.1,250.8 L821.2,249.1 L824.1,247.6 L835.9,248.2 L856.1,241.4" fill="none" stroke="#ef3b20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="856.0" cy="242.0" r="5" fill="#ef3b20"/>
-  <text x="776.0" y="232.0" font-family="'Caveat', cursive, sans-serif" font-size="16" font-weight="700" fill="#ef3b20">21,045</text>
+  <path d="M97.7,417.9 L101.5,410.8 L107.5,406.0 L167.0,379.0 L182.9,377.5 L193.4,376.7 L222.1,366.1 L237.1,362.4 L248.0,362.5 L251.9,359.1 L277.9,353.4 L286.6,354.0 L291.5,356.0 L322.1,347.6 L340.5,337.7 L343.1,338.2 L344.6,339.4 L360.1,333.9 L397.3,326.5 L414.7,325.4 L424.4,324.3 L427.2,324.5 L433.2,327.1 L453.3,315.8 L461.7,315.0 L472.6,310.6 L502.0,296.5 L522.7,294.6 L545.2,290.8 L553.6,292.9 L575.6,288.9 L594.8,278.5 L604.7,279.2 L611.2,276.1 L617.2,271.8 L637.5,272.5 L643.7,271.1 L649.1,269.6 L659.1,269.7 L700.2,265.2 L707.6,263.3 L714.0,266.3 L730.1,262.4 L730.5,260.5 L740.5,258.5 L759.2,255.1 L765.5,257.9 L776.7,250.8 L784.2,252.3 L790.3,251.9 L796.3,251.9 L803.0,250.5 L806.4,250.6 L817.5,248.9 L820.4,247.4 L832.2,248.0 L856.1,239.0" fill="none" stroke="#ef3b20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="856.0" cy="239.5" r="5" fill="#ef3b20"/>
+  <text x="776.0" y="229.5" font-family="'Caveat', cursive, sans-serif" font-size="16" font-weight="700" fill="#ef3b20">21,203</text>
   <text x="96.0" y="482" text-anchor="middle" font-family="'Caveat', cursive, sans-serif" font-size="15" font-weight="600" fill="#2c2a29">May 17</text>
-  <text x="286.0" y="482" text-anchor="middle" font-family="'Caveat', cursive, sans-serif" font-size="15" font-weight="600" fill="#2c2a29">Jul 5</text>
-  <text x="476.0" y="482" text-anchor="middle" font-family="'Caveat', cursive, sans-serif" font-size="15" font-weight="600" fill="#2c2a29">Aug 23</text>
-  <text x="666.0" y="482" text-anchor="middle" font-family="'Caveat', cursive, sans-serif" font-size="15" font-weight="600" fill="#2c2a29">Oct 11</text>
-  <text x="856.0" y="482" text-anchor="middle" font-family="'Caveat', cursive, sans-serif" font-size="15" font-weight="600" fill="#2c2a29">Nov 29</text>
+  <text x="285.0" y="482" text-anchor="middle" font-family="'Caveat', cursive, sans-serif" font-size="15" font-weight="600" fill="#2c2a29">Jul 5</text>
+  <text x="477.9" y="482" text-anchor="middle" font-family="'Caveat', cursive, sans-serif" font-size="15" font-weight="600" fill="#2c2a29">Aug 24</text>
+  <text x="667.0" y="482" text-anchor="middle" font-family="'Caveat', cursive, sans-serif" font-size="15" font-weight="600" fill="#2c2a29">Oct 12</text>
+  <text x="856.0" y="482" text-anchor="middle" font-family="'Caveat', cursive, sans-serif" font-size="15" font-weight="600" fill="#2c2a29">Nov 30</text>
   <text x="476" y="546" text-anchor="middle" font-family="'Caveat', cursive, sans-serif" font-size="17" font-weight="600" fill="#5c5a59">Date</text>
   <text transform="translate(22 284) rotate(-90)" text-anchor="middle" font-family="'Caveat', cursive, sans-serif" font-size="17" font-weight="600" fill="#5c5a59">Downloads</text>
   
